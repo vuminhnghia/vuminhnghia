@@ -1,34 +1,27 @@
 # Hi, I'm Nghia 👋
-### AI Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vumnghia/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=Uk6sf2UAAAAJ&hl=en)
-[![Website/Blog](https://img.shields.io/badge/Website-vuminhnghia.github.io-black?style=flat&logo=google-chrome)](https://vuminhnghia.github.io)
-[![Email](https://img.shields.io/badge/Email-vuminhnghia.work%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vuminhnghia.work@gmail.com)
+I'm an AI Engineer from Hanoi, Vietnam. I teach machines to talk — and to talk like someone else.
 
----
+🔊 I work on speech AI: text-to-speech, voice conversion, ASR. I like that it's a field where you can *hear* your bugs.
+🔨 Currently at Creative Force, building the AI engine behind Dreem. Before that, CMC ATI (Vivoice, C-Meet, Smart Video Search) and VinAI Research.
+🤖 Lately I've been deep in LLMs and agentic workflows — LangGraph, MCP, RAG — partly to see how much of my own job I can automate.
+🎓 I studied at HUST, which is a long way of saying I got comfortable with things that break at 2am.
+☕ Fun fact: I measure model training runs in cups of coffee. Some runs are expensive.
 
-### About
-
-AI Engineer, mostly working on speech (TTS, voice conversion) and LLM/agentic systems.
-
-- Studied Smart Embedded Systems & IoT at Hanoi University of Science and Technology (HUST)
-- Currently at Creative Force, working on the AI engine behind Dreem
-- Previously at CMC ATI and VinAI Research
-- Outside work: coffee, and reading whatever paper looks interesting that week
+I'm best reached via [email](mailto:vuminhnghia.work@gmail.com). Always happy to talk about voices, models, or anything half-finished.
 
 ---
 
-### 🛠️ Core Tech Stack
+### Tech Stack
 
-* **Agentic & GenAI:** LangGraph, Model Context Protocol (MCP), Vertex AI, FAL, FLUX, GPT-Image
-* **Speech & Audio AI:** Librosa, FasterWhisper, F5-TTS, CosyVoice, Diarization Pipeline
-* **LLMs & Vector Search:** LangChain, RAG, Quantization (NF4, 4-bit), Milvus, ChromaDB, ElasticSearch
-* **Engineering & Cloud:** Python, C/C++, FastAPI, Sanic, Flask, AWS (SQS, SNS, S3, ECS), Docker
+- **Agentic & GenAI:** LangGraph, Model Context Protocol (MCP), Vertex AI, FAL, FLUX, GPT-Image
+- **Speech & Audio AI:** Librosa, FasterWhisper, F5-TTS, CosyVoice, Diarization Pipeline
+- **LLMs & Vector Search:** LangChain, RAG, Quantization (NF4, 4-bit), Milvus, ChromaDB, ElasticSearch
+- **Engineering & Cloud:** Python, C/C++, FastAPI, Sanic, Flask, AWS (SQS, SNS, S3, ECS), Docker
 
 ---
 
 ### Publications
 
-* **Twinkle-VC: A Robust and High-Quality Zero-Shot Voice Conversion System** — first author, VLSP 2025
-* **Twinkle-ASR: A Lightweight and Sufficient Framework** — co-author, VLSP 2025
+- **Twinkle-VC: A Robust and High-Quality Zero-Shot Voice Conversion System** — first author, VLSP 2025
+- **Twinkle-ASR: A Lightweight and Sufficient Framework** — co-author, VLSP 2025
